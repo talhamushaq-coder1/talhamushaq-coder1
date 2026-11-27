@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center"><img src="tm-logo-animated.gif" alt="TM — Talha Mushtaq" width="120"></p>
+<h1 align="center">Talha Mushtaq</h1>
+<p align="center">Developer & Creator · Building useful tools for the web</p>
 
-<!--
-**talhamushaq-coder1/talhamushaq-coder1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
+Hi, I'm Talha Mushtaq. I build web apps and tools — from media downloaders to business apps — with a focus on clean, premium design and working functionality.
 
-Here are some ideas to get you started:
+## Skills
+JavaScript · TypeScript · React · Tailwind CSS · Node.js · Cloudflare Workers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+- **MediaHub PRO** — Multi-Platform Video & Audio Downloader (YouTube, TikTok, Instagram) — https://github.com/talhamushaq-coder1/mediahub
+
+## Contact
+📧 talhamushtaq645@gmail.com
